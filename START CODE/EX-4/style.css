@@ -1,0 +1,73 @@
+body {
+    background-color: white;
+    box-shadow:5px;
+    color: rgb(28, 25, 7)
+}
+.card{
+    /* display: flex; */
+    
+
+}
+h1, h2 {
+    text-align: center;
+    font-family: sans-serif;
+    
+}
+
+.container{
+    width: 750px;
+    height: 700px;
+    background-color: palevioletred;
+}
+.profile{
+    width: 230px;
+    height: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    border :3px solid #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+    
+
+}
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.icon i {
+    font-size: 30px;
+    margin: 10px;
+    cursor: pointer;
+    padding: 10px;
+    
+}
+.hr {
+    background-color: black;
+}
+.bio {
+    padding: 10px;
+    margin: 10px;
+    font-size: 18px;
+    text-align: center;
+}
+button {
+    padding: 10px;
+    margin: 80px 20px;
+    margin-left: 500px;
+    background-color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.container button :hover{
+    color: plum;
+}
+a :visited {
+    color: red;
+    
+}

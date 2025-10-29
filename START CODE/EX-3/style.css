@@ -1,0 +1,17 @@
+/* TODO */
+button{
+    background-color: pink;
+    color: white;
+    border: 5px solid;
+    border-color: rgb(200, 120, 162);
+    padding: 30px 50px;
+    font-size: 30px;
+    font-family: sans-serif;
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+button:hover {
+    background-color: palevioletred;
+
+}

@@ -1,0 +1,35 @@
+
+    body {
+        background-color:gray;
+        padding: 20px 100px;
+        margin: 0 100px 0 100px;
+
+    }
+    .div1, .div2, .div3 {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+        padding-left: 15px;
+    }
+    .para {
+        text-align: left;
+        padding-top: 10px;
+    }
+    .b1, .b2, .b3 {
+        
+        padding: 10px 20px;
+        border-radius: 30px;
+        cursor: pointer;
+    }
+    .b1{
+        background-color: green;
+    }
+    .b2{
+        background-color: brown;
+    }
+    .b3{
+        background-color: cadetblue;
+    }
+
+    
